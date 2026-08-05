@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#E0392A" stroke="#262220" stroke-width="3"/>
+  <path d="M14 14 A30 30 0 0 1 50 14" fill="none" stroke="#F5EDE0" stroke-width="3"/>
+  <path d="M14 50 A30 30 0 0 0 50 50" fill="none" stroke="#F5EDE0" stroke-width="3"/>
+  <text x="32" y="41" font-family="'Baloo 2', 'Arial Rounded MT Bold', sans-serif" font-weight="800" font-size="28" fill="#F5EDE0" text-anchor="middle">K</text>
+</svg>
